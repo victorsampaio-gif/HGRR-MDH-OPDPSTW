@@ -1,0 +1,25 @@
+*.exe
+*.o
+Algorithms/hgrr
+Algorithms/mbilsa
+Algorithms/mbilsa_t
+Algorithms/orquestrador
+Algorithms/resultados*.csv
+Calibration/hgrr
+Calibration/target_runner
+Calibration/orquestrador
+Calibration/kfold/
+Calibration/*.csv
+Calibration/parametros_fixos.txt
+Calibration/execucao.log
+Models/logs_milp/
+Models/resultados_milp.csv
+Test instances/instancias/
+Test instances/instancias_milp/
+Case study/dados/
+Case study/saidas/
+Case study/*.json
+Case study/resultados_caso.csv
+Case study/hgrr_caso
+Case study/mbilsa_t_caso
+__pycache__/
